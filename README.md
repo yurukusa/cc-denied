@@ -30,4 +30,4 @@ npx cc-denied --top 20        # show top 20 denied commands (default: 10)
 
 ## Part of cc-toolkit
 
-96 free tools for Claude Code users → https://yurukusa.github.io/cc-toolkit/
+104 free tools for Claude Code users → https://yurukusa.github.io/cc-toolkit/
